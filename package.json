@@ -1,0 +1,12 @@
+{
+  "name": "skyfence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SkyFence tracks live aircraft positions from OpenSky on a web map.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

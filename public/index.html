@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkyFence</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <section class="brand">
+          <p class="eyebrow">SkyFence</p>
+          <h1>Live Aircraft Map</h1>
+        </section>
+
+        <section class="panel">
+          <div class="metric">
+            <span class="metric-label">Aircraft in view</span>
+            <strong id="aircraftCount">0</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Last update</span>
+            <strong id="lastUpdate">Waiting</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Area</span>
+            <strong id="currentArea">Bangkok</strong>
+          </div>
+        </section>
+
+        <section class="panel controls">
+          <label for="areaSelect">Tracking area</label>
+          <select id="areaSelect">
+            <option value="bangkok">Bangkok / BKK</option>
+            <option value="thailand">Thailand</option>
+            <option value="singapore">Singapore</option>
+            <option value="tokyo">Tokyo</option>
+          </select>
+          <button id="refreshButton" type="button">Refresh now</button>
+        </section>
+
+        <section class="panel status-panel">
+          <span id="statusDot" class="status-dot"></span>
+          <p id="statusText">Connecting to OpenSky...</p>
+        </section>
+      </aside>
+
+      <section class="map-wrap" aria-label="Live aircraft map">
+        <div id="map"></div>
+      </section>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
